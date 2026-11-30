@@ -51,7 +51,7 @@ jobs:
       - name: Build ISO
         id: build
         # ublue-os/titanoboa has no tagged releases; pinned to main's HEAD as of 2026-07-15.
-        uses: ublue-os/titanoboa@5c457c3d0518bd17e754be0fd98a60d29d26abb4
+        uses: ublue-os/titanoboa@cb43b4bd9a015fa70dd12a92668fb8d928128416
         with:
           image-ref: localhost/xfce-installer:latest
           iso-dest: xfce-live.iso
